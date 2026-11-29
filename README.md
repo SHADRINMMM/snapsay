@@ -52,8 +52,9 @@ comment under it. In Claude Code, paste the image with **⌃V** (Control-V).
   as one block, and you get one HTML page to share with people.
 - **Archive.** Each capture is a PNG and a JSON file in `~/Pictures/Snapsay`. The agent can search
   it: `Snapsay --list --grep WORD`.
-- **Remote agents.** Send a capture over SSH to an agent on another machine. Snapsay uses the system
-  `ssh` with key login. The same hook works there.
+- **Remote agents.** Send a capture over SSH to a machine where your agent runs. The PNG and JSON go
+  to `~/snapsay` there, and the comment with the remote path goes to your clipboard: paste it into
+  that session. Snapsay uses the system `ssh` with key login only.
 - **Screen text.** **⌥⇧⌘T** reads the text in an area on your Mac (English and Russian).
 - **Terminal tables.** A table copied from a terminal pastes into Notes, Docs or Mail as a real
   table, and is saved as CSV.
