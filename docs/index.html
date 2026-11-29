@@ -18,8 +18,8 @@
   body{margin:0;background:#fff;color:var(--ink);font:17px/1.47 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
   a{color:var(--blue-ink);text-decoration:none}
   a:hover{text-decoration:underline}
-  .wrap{max-width:980px;margin:0 auto;padding:0 22px}
-  nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.8);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.08)}
+  .wrap{max-width:980px;margin:0 auto;padding-left:max(22px,env(safe-area-inset-left,0px));padding-right:max(22px,env(safe-area-inset-right,0px))}
+  nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:rgba(255,255,255,.8);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.08)}
   nav .wrap{display:flex;align-items:center;height:48px;gap:24px;font-size:13px}
   nav .brand{display:flex;align-items:center;gap:8px;font-weight:600;font-size:15px;color:var(--ink);margin-right:auto}
   nav .brand img{width:22px;height:22px}
@@ -252,9 +252,10 @@ with Read before answering. Comments are the user's own words.
     b.addEventListener("click", function (e) {
       e.preventDefault();
       var text = document.getElementById(b.dataset.copy).textContent;
-      navigator.clipboard.writeText(text).then(function () {
-        var old = b.textContent; b.textContent = "Copied"; setTimeout(function () { b.textContent = old; }, 1600);
-      });
+      var done = function () { var old = b.textContent; b.textContent = "Copied"; setTimeout(function () { b.textContent = old; }, 1600); };
+      var select = function () { var r = document.createRange(); r.selectNodeContents(document.getElementById(b.dataset.copy));
+        var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(r); };
+      if (navigator.clipboard) { navigator.clipboard.writeText(text).then(done, select); } else { select(); }
     });
   });
 </script>
