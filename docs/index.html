@@ -227,6 +227,7 @@ with Read before answering. Comments are the user's own words.
     <details><summary>Why is it installed from Terminal?</summary><p>Snapsay is not notarized by Apple yet. A file downloaded with curl opens without the "unidentified developer" dialog. The script is short and public: read it before you run it. After each update macOS asks for Screen Recording permission again.</p></details>
     <details><summary>Does a capture reach every Claude Code session?</summary><p>No. It goes to the one session you pick. A session shows up in Snapsay after you send a message in it. The installer adds the hook to your user settings, so it works in every project.</p></details>
     <details><summary>Does it work with Codex or Cursor?</summary><p>Snapsay is built for Claude Code: captures arrive through a Claude Code hook. For other tools, each capture is a PNG and a JSON file you can point them to, and you can pin any app as a place to send it.</p></details>
+    <details><summary>Does this page track me?</summary><p>This page counts visits with Cloudflare Web Analytics. It sets no cookies. The Snapsay app itself makes no network requests of its own.</p></details>
     <details><summary>Is it open source?</summary><p>No. The app is free to use. The installer and the hook settings are public in the <a href="https://github.com/SHADRINMMM/snapsay">repository</a>.</p></details>
     <details><summary>How do I uninstall it?</summary><p>Run <code>curl -fsSL https://raw.githubusercontent.com/SHADRINMMM/snapsay/main/install.sh | sh -s -- --uninstall</code>. It removes the app and its hook entries and keeps your other Claude Code settings. Your captures stay in their folder.</p></details>
   </div>
@@ -259,5 +260,6 @@ with Read before answering. Comments are the user's own words.
     });
   });
 </script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "857f8387868544f1a2a3a76ed28a9729"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
