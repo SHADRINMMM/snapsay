@@ -1,0 +1,13 @@
+{
+  "description": "Snapsay: hand fresh captures and finished reviews to the agent. Steps aside when the installer already put the same hook in ~/.claude/settings.json.",
+  "hooks": {
+    "UserPromptSubmit": [
+      { "hooks": [ { "type": "command", "timeout": 5,
+        "command": "\"$HOME/Applications/Snapsay.app/Contents/MacOS/Snapsay\" --hook --plugin || true" } ] }
+    ],
+    "PostToolUse": [
+      { "hooks": [ { "type": "command", "timeout": 5,
+        "command": "\"$HOME/Applications/Snapsay.app/Contents/MacOS/Snapsay\" --hook --plugin || true" } ] }
+    ]
+  }
+}

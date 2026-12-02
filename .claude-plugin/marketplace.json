@@ -1,0 +1,12 @@
+{
+  "name": "snapsay",
+  "owner": { "name": "SHADRINMMM", "url": "https://github.com/SHADRINMMM" },
+  "description": "Snapsay: screenshots with a comment, delivered to your Claude Code session.",
+  "plugins": [
+    {
+      "name": "snapsay",
+      "source": "./plugins/snapsay",
+      "description": "Hook for the Snapsay Mac app: captures and comments arrive with your next message, or at the next tool call if the agent is busy."
+    }
+  ]
+}

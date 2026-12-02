@@ -91,6 +91,18 @@ To add or remove the hook yourself:
 
 A session shows up in Snapsay after you send a message in it.
 
+### As a Claude Code plugin
+
+The hook also ships as a plugin. The plugin is only the hook: install the app first.
+
+```
+/plugin install snapsay --marketplace SHADRINMMM/snapsay
+```
+
+On older Claude Code: `/plugin marketplace add SHADRINMMM/snapsay`, then `/plugin install snapsay@snapsay`.
+If the installer already added the hook to your settings, the plugin's copy stays quiet, so each capture
+is delivered once (Snapsay 0.7.1 or later).
+
 ## Privacy
 
 Captures, comments and the archive stay on your Mac. Snapsay makes no network requests of its own.

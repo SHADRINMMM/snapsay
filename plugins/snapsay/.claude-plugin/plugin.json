@@ -1,0 +1,10 @@
+{
+  "name": "snapsay",
+  "displayName": "Snapsay",
+  "version": "0.7.1",
+  "description": "Hook for the Snapsay Mac app: screenshots with your comment arrive in the Claude Code session you typed in last. Needs the app: curl -fsSL https://raw.githubusercontent.com/SHADRINMMM/snapsay/main/install.sh | sh",
+  "author": { "name": "SHADRINMMM", "url": "https://github.com/SHADRINMMM" },
+  "homepage": "https://shadrinmmm.github.io/snapsay/",
+  "repository": "https://github.com/SHADRINMMM/snapsay",
+  "keywords": ["screenshot", "macos", "menu-bar", "hooks", "context"]
+}
